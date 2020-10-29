@@ -5,6 +5,7 @@
 
 ## 2. Flow of Events
 ### Activity Diagram
+![activity diagram](https://github.com/Mueller-Patrick/Betterzon/blob/master/doku/AC_Crawler.png)
 
 
 ## 3. Special Requirements
