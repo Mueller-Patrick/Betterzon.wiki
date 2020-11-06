@@ -6,7 +6,7 @@
 - [Cucumber Test](https://github.com/Mueller-Patrick/Betterzon/blob/master/CucumberTests/src/test/resource/searchProduct.feature)
 
 ### Price Alarm List
-- UCS //TODO
+- [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Price-Alarm-List)<br>
 - [Cucumber Test](https://github.com/Mueller-Patrick/Betterzon/blob/master/CucumberTests/src/test/resource/priceAlarms.feature)
 
 ### Web Crawler
