@@ -10,11 +10,11 @@
 - [Cucumber Test](https://github.com/Mueller-Patrick/Betterzon/blob/master/CucumberTests/src/test/resource/priceAlarms.feature)
 
 ### Web Crawler
-- [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Web-Crawler)
+- [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Web-Crawler)<br>
 - Cucumber Test //TODO
 
 ### Manage Vendor Shop
-- [UCS] (https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Manage-Vendor-Shop)
+- [UCS] (https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Manage-Vendor-Shop)<br>
 - Cucumber Test //TODO
 
 ### Favorite Shop List
