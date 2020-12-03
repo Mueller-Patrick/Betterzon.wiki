@@ -13,3 +13,6 @@
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Web-Crawler)
 - Cucumber Test //TODO
 
+### Manage Vendor Shop
+- [UCS] //TODO
+- Cucumber Test //TODO
