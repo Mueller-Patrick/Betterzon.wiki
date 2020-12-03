@@ -14,5 +14,9 @@
 - Cucumber Test //TODO
 
 ### Manage Vendor Shop
-- [UCS] //TODO
+- [UCS] (https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Manage-Vendor-Shop)
+- Cucumber Test //TODO
+
+### Favorite Shop List
+- [UCS] (https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Favorite-Shop-List)
 - Cucumber Test //TODO
