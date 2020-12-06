@@ -1,4 +1,5 @@
 ## [SRS](https://github.com/Mueller-Patrick/Betterzon/wiki/SRS)
+## [SAD](https://github.com/Mueller-Patrick/Betterzon/wiki/Software-Architecture-Document-(SAD))
 
 ## Use Cases
 ### Search for Product
