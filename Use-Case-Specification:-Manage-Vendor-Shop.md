@@ -9,16 +9,15 @@ When they are logged in, they can
 
 ## 2. Flow of Events
 ### Activity Diagram
-//![activity diagram](https://example.com)
-
-//TODO
+![activity diagram](https://github.com/Mueller-Patrick/Betterzon/blob/master/doku/AC-ManageVendorShop.png?raw=true)
 
 ## 3. Special Requirements
 TBD
 
 ## 4. Preconditions
-### 4.1 The Database has to accept connections
-### 4.2 A configuration file has to be in place
+### 4.1 Vendor Verification Process
+There needs to be a Vendor Verification Process in place. 
+We do not want third parties to impersonate actual vendors. 
 
 ## 5. Postconditions
 TBD
