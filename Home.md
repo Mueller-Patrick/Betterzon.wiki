@@ -21,3 +21,7 @@
 ### Favorite Shop List
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Favorite-Shop-List)<br>
 - Cucumber Test //TODO
+
+### Add new products
+- UCS //TODO<br>
+- Cucumber Test //TODO
