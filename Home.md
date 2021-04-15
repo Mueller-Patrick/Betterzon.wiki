@@ -12,7 +12,7 @@
 
 ### Web Crawler
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Web-Crawler)<br>
-- Cucumber Test //TODO
+- Cucumber Test // N/A
 
 ### Manage Vendor Shop
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Manage-Vendor-Shop)<br>
