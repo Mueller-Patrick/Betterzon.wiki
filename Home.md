@@ -25,3 +25,8 @@
 ### Add new products
 - UCS //TODO<br>
 - Cucumber Test //TODO
+
+
+### Page Administration
+- UCS //TODO<br>
+- Cucumber Test //TODO
