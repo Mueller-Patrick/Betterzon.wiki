@@ -30,3 +30,6 @@
 ### Page Administration
 - UCS //TODO<br>
 - Cucumber Test //TODO
+
+## Testing
+- [Test Plan](https://github.com/Mueller-Patrick/Betterzon/wiki/Test-Plan)<br>
