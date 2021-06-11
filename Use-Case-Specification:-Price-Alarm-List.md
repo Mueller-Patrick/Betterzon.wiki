@@ -28,4 +28,4 @@ Obviously, an anonymous user is not able to set a price alarm and is therefore a
 N/A
 
 ## 6. Function Points
-[tbd]
+18
