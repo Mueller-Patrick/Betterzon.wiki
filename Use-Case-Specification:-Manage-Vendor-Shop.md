@@ -12,7 +12,7 @@ When they are logged in, they can
 ![activity diagram](https://github.com/Mueller-Patrick/Betterzon/blob/master/doku/AC-ManageVendorShop.png?raw=true)
 
 ## 3. Special Requirements
-TBD
+N/A
 
 ## 4. Preconditions
 ### 4.1 Vendor Verification Process
@@ -20,7 +20,7 @@ There needs to be a Vendor Verification Process in place.
 We do not want third parties to impersonate actual vendors. 
 
 ## 5. Postconditions
-TBD
+N/A
 
 ## 6. Function Points
 [tbd]
