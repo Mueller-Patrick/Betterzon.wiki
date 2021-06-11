@@ -20,4 +20,4 @@ The admin has to have valid administration credentials
 N/A
 
 ## 6. Function Points
-[tbd]
+13
