@@ -10,13 +10,13 @@ Users can add a shop to their favorites on the vendor detail page.
 
 
 ## 3. Special Requirements
-TBD
+N/A
 
 ## 4. Preconditions
 ### 4.1 The user is logged in
 
 ## 5. Postconditions
-TBD
+N/A
 
 ## 6. Function Points
 [tbd]
