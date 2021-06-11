@@ -23,12 +23,12 @@
 - Cucumber Test //TODO
 
 ### Add new products
-- UCS //TODO<br>
+- [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Add-New-Products)<br>
 - Cucumber Test //TODO
 
 
 ### Page Administration
-- UCS //TODO<br>
+- [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Page-Administration)<br>
 - Cucumber Test //TODO
 
 ## Testing
