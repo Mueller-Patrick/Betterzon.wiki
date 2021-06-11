@@ -20,4 +20,4 @@ Existing products must not be added again. This can be done by checking the Amaz
 N/A
 
 ## 6. Function Points
-[tbd]
+98
