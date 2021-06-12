@@ -24,12 +24,12 @@
 
 ### Add new products
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Add-New-Products)<br>
-- Cucumber Test //TODO
+- Cucumber Test // N/A
 
 
 ### Page Administration
 - [UCS](https://github.com/Mueller-Patrick/Betterzon/wiki/Use-Case-Specification:-Page-Administration)<br>
-- Cucumber Test //TODO
+- Cucumber Test // N/A
 
 ## Testing
 - [Test Plan](https://github.com/Mueller-Patrick/Betterzon/wiki/Test-Plan)<br>
