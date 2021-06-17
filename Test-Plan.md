@@ -378,7 +378,7 @@ N/A
 
 ## 11. Iteration Milestones
 
-We want to keep over 75% code coverage.
+We want to keep over 70% code coverage.
 
 ## 12. Risks, Dependencies, Assumptions, and Constraints
 
