@@ -6,6 +6,8 @@ When they are logged in, they can
 - Disable certain listings
 - Change contact information of their shop
 - Unlist their shop entirely
+### 1.2 Feature File
+Find the .feature file [here](https://github.com/Mueller-Patrick/Betterzon/blob/develop/CucumberTests/src/test/resource/manageVendor.feature)
 
 ## 2. Flow of Events
 ### Activity Diagram
