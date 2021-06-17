@@ -2,6 +2,8 @@
 ## 1. Use-Case: Search for Product
 ### 1.1 Brief Description
 This use case shows the flow for searching a product and (if logged in) setting a price alarm.
+### 1.2 Feature File
+Find the .feature file [here](https://github.com/Mueller-Patrick/Betterzon/blob/master/CucumberTests/src/test/resource/searchProduct.feature)
 
 ## 2. Flow of Events
 ### Activity Diagram
