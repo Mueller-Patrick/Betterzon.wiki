@@ -2,6 +2,8 @@
 ## 1. Use-Case: Price Alarm List
 ### 1.1 Brief Description
 This use case shows the flow for accessing the price alarm list and removing single price alarms.
+### 1.2 Feature File
+Find the .feature file [here](https://github.com/Mueller-Patrick/Betterzon/blob/master/CucumberTests/src/test/resource/priceAlarms.feature)
 
 ## 2. Flow of Events
 ### Activity Diagram
